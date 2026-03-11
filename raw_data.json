@@ -1,0 +1,35 @@
+{
+  "google": {
+    "name": "Benelli bike Panamá",
+    "category": "Tienda de bicicletas",
+    "address": "C. Rubén Darío, Panamá, Provincia de Panamá",
+    "phone": "6474-7525",
+    "website": "",
+    "hours": {
+      "info": "miércoles, De 9 a.m. a 6 p.m., Copiar el horario de atención"
+    },
+    "rating": "5.0",
+    "review_count": "",
+    "reviews": [
+      {
+        "name": "Andreina Rivas\n3 opiniones",
+        "stars": "5",
+        "text": "​Cinco estrellas se quedan cortas! Hoy fui a retirar mi nueva bicicleta a Benelli Bike Panamá y la experiencia fue sencillamente impecable. Quiero destacar la atención de los dos señores que me ayudaron; su amabilidad y profesionalismo…"
+      },
+      {
+        "name": "Andreina Rivas\n3 opiniones",
+        "stars": "5",
+        "text": "​Cinco estrellas se quedan cortas! Hoy fui a retirar mi nueva bicicleta a Benelli Bike Panamá y la experiencia fue sencillamente impecable. Quiero destacar la atención de los dos señores que me ayudaron; su amabilidad y profesionalismo…"
+      }
+    ],
+    "photos_downloaded": [
+      "C:\\Users\\humbe\\selling websites\\_temp_assets\\maps_photo_1.jpg"
+    ]
+  },
+  "social": {},
+  "socials_urls": {
+    "instagram": "",
+    "facebook": ""
+  },
+  "scraped_at": "2026-03-11T15:39:43.832919"
+}

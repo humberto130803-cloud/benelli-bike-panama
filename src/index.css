@@ -1,0 +1,24 @@
+@import 'tailwindcss';
+@theme {
+  --color-primary: #D32F2F;
+  --color-primary-dark: #1A1A1A;
+  --color-primary-light: #EF5350;
+  --color-secondary: #E67E22;
+  --color-secondary-light: #F39C12;
+  --color-neutral-light: #FAF9F6;
+  --color-neutral-dark: #2C2C2C;
+  --color-peach: #FDDCB5;
+  --color-peach-dark: #F5C690;
+  --font-heading: 'Raleway', sans-serif;
+  --font-body: 'Open Sans', sans-serif;
+}
+@layer base {
+  html {
+    background: #1A1A1A;
+  }
+  body {
+    font-family: var(--font-body);
+    background: #1A1A1A;
+    color: white;
+  }
+}
